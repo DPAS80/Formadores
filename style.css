@@ -1,0 +1,105 @@
+/* ==================================================== */
+/* CONFIGURAÇÕES GERAIS E CORES DO BLOG                */
+/* ==================================================== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f6f8; /* Cor de fundo cinza bem clara para o blog */
+    color: #333333; /* Cor do texto geral */
+}
+
+/* Estilo do Cabeçalho */
+.cabecalho {
+    background-color: #2c3e50; /* Cor azul escuro profissional */
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* ==================================================== */
+/* ESTRUTURA DE COLUNAS (O SEU ESQUEMA ILUSTRADO)       */
+/* ==================================================== */
+
+/* O container usa 'flex' para alinhar os filhos (main e aside) lado a lado */
+.container-blog {
+    display: flex;
+    max-width: 1200px; /* Largura máxima que o blog alcança na tela */
+    margin: 30px auto; /* Centraliza o blog na tela do computador */
+    padding: 0 20px;
+    gap: 30px; /* Cria o espaço de separação entre as duas colunas */
+}
+
+/* Coluna Esquerda: Ocupa 70% do espaço disponível */
+.conteudo-principal {
+    flex: 7;
+}
+
+/* Coluna Direita (Barra Lateral): Ocupa 30% do espaço disponível */
+.barra-lateral {
+    flex: 3;
+}
+
+/* ==================================================== */
+/* ESTILIZAÇÃO DOS ELEMENTOS INTERNOS                   */
+/* ==================================================== */
+
+/* Design do Post do Blog */
+.post {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px; /* Deixa as pontas do bloco arredondadas */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05); /* Sombra leve atrás do post */
+    margin-bottom: 30px;
+}
+
+.post img {
+    width: 100%; /* Faz a imagem se ajustar perfeitamente à largura do post */
+    height: auto;
+    border-radius: 6px;
+    margin: 15px 0;
+}
+
+.post p {
+    line-height: 1.6; /* Aumenta o espaçamento entre as linhas para facilitar a leitura */
+    font-size: 16px;
+}
+
+/* Design do Botão */
+.botao-post {
+    background-color: #27ae60; /* Verde que remete à cooperação/empatia */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer; /* Transforma a seta do mouse na mãozinha de clique */
+}
+
+/* Design dos Blocos da Barra Lateral (Lista de Interesses, Sobre Mim, etc) */
+.bloco-lateral {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    margin-bottom: 20px; /* Espaço entre um bloco e outro na barra lateral */
+}
+
+/* Estilização da Lista de Interesses */
+.bloco-lateral ul {
+    padding-left: 20px; /* Dá espaço para os pontos da lista aparecerem */
+}
+
+.bloco-lateral li {
+    margin-bottom: 10px; /* Espaço entre cada item da lista */
+    font-size: 15px;
+}
+
+/* Estilo do Rodapé */
+.rodape {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
